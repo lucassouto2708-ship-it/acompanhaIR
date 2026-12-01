@@ -7,6 +7,10 @@ Versões marcadas com **Banco** exigiram rodar o `supabase/schema.sql` no Supaba
 Para marcar uma versão no GitHub (opcional, não altera o site): **Releases → Draft a new release →
 Choose a tag** (ex.: `v1.17`) → em **Target**, escolher o commit da versão → **Publish release**.
 
+## v1.24 — 01/12/2026
+
+- Assinatura "Desenvolvido por Lucas Souto": no cabeçalho (ao lado do nome do sistema, some em telas estreitas), no rodapé das telas logadas e abaixo do formulário de login. Nenhuma mudança de funcionamento
+
 ## v1.23 — 18/11/2026
 
 - Botão **Exportar** vira um menu: **PDF por município**, **CSV por município** e o CSV completo de antes
